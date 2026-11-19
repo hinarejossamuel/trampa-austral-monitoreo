@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-fondo text-tinta font-sans antialiased;
+  }
+  :focus-visible {
+    outline: 3px solid #E6C229;
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .num { font-variant-numeric: tabular-nums; }
+  /* Etiqueta de ficha técnica: mayúscula pequeña */
+  .etiqueta {
+    @apply text-xs font-semibold uppercase tracking-[0.08em];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+}
